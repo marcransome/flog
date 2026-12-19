@@ -113,7 +113,7 @@ uk.co.fidgetbox.flog alias --runtime--failure -l fault -s uk.co.fidgetbox.server
 * The [just](https://github.com/casey/just) command runner
 * `pkg-config` version `>=0.29.2`
 * `libpopt` version `>=1.19`
-* `libcmocka` version `>=1.1.7`
+* `libcmocka` version `>=2.0.3`
 * [Pandoc](https://github.com/jgm/pandoc) (if building the `man` page)
 
 ### Building from source
